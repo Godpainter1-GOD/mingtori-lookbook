@@ -24,3 +24,9 @@ npm run build
 ```
 
 데이터베이스 변경 사항은 `drizzle/`에 있습니다. 회원 정보와 운영 데이터는 저장소에 포함하지 않습니다.
+
+## GitHub Pages
+
+공유용 갤러리 주소: https://godpainter1-god.github.io/mingtori-lookbook/
+
+`node scripts/build-pages.mjs`는 `dist/pages/`에 정적 갤러리를 생성합니다. 룩북·의상·액세서리 필터, 확대 보기와 다운로드를 제공합니다. 블로그와 SNS는 빌드 시점의 공개 내용으로 저장됩니다. 회원·댓글·스크랩은 기존 서버 사이트로 연결됩니다. GitHub Pages는 `gh-pages` 브랜치 루트에서 제공합니다.
