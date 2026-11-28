@@ -1,0 +1,236 @@
+[
+  {
+    "id": 1,
+    "file": "assets/converted/MINGTORI_001_REAL.webp",
+    "style": "real",
+    "revised": false
+  },
+  {
+    "id": 3,
+    "file": "assets/converted/MINGTORI_003_REAL.webp",
+    "style": "real",
+    "revised": false
+  },
+  {
+    "id": 4,
+    "file": "assets/converted/MINGTORI_004_REAL.webp",
+    "style": "real",
+    "revised": false
+  },
+  {
+    "id": 5,
+    "file": "assets/converted/MINGTORI_005_REAL.webp",
+    "style": "real",
+    "revised": false
+  },
+  {
+    "id": 6,
+    "file": "assets/converted/MINGTORI_006_REAL.webp",
+    "style": "real",
+    "revised": false
+  },
+  {
+    "id": 7,
+    "file": "assets/converted/MINGTORI_007_REAL.webp",
+    "style": "real",
+    "revised": false
+  },
+  {
+    "id": 9,
+    "file": "assets/converted/MINGTORI_009_REAL.webp",
+    "style": "real",
+    "revised": false
+  },
+  {
+    "id": 10,
+    "file": "assets/converted/MINGTORI_010_REAL.webp",
+    "style": "real",
+    "revised": false
+  },
+  {
+    "id": 11,
+    "file": "assets/converted/MINGTORI_011_REAL.webp",
+    "style": "real",
+    "revised": false
+  },
+  {
+    "id": 12,
+    "file": "assets/converted/MINGTORI_012_REAL.webp",
+    "style": "real",
+    "revised": false
+  },
+  {
+    "id": 13,
+    "file": "assets/converted/MINGTORI_013_REAL.webp",
+    "style": "real",
+    "revised": false
+  },
+  {
+    "id": 14,
+    "file": "assets/converted/MINGTORI_014_WEBTOON.webp",
+    "style": "webtoon",
+    "revised": false
+  },
+  {
+    "id": 15,
+    "file": "assets/converted/MINGTORI_015_WEBTOON.webp",
+    "style": "webtoon",
+    "revised": true
+  },
+  {
+    "id": 16,
+    "file": "assets/converted/MINGTORI_016_WEBTOON.webp",
+    "style": "webtoon",
+    "revised": true
+  },
+  {
+    "id": 17,
+    "file": "assets/converted/MINGTORI_017_WEBTOON.webp",
+    "style": "webtoon",
+    "revised": true
+  },
+  {
+    "id": 18,
+    "file": "assets/converted/MINGTORI_018_WEBTOON.webp",
+    "style": "webtoon",
+    "revised": true
+  },
+  {
+    "id": 19,
+    "file": "assets/converted/MINGTORI_019_WEBTOON.webp",
+    "style": "webtoon",
+    "revised": true
+  },
+  {
+    "id": 20,
+    "file": "assets/converted/MINGTORI_020_WEBTOON.webp",
+    "style": "webtoon",
+    "revised": true
+  },
+  {
+    "id": 21,
+    "file": "assets/converted/MINGTORI_021_WEBTOON.webp",
+    "style": "webtoon",
+    "revised": false
+  },
+  {
+    "id": 22,
+    "file": "assets/converted/MINGTORI_022_WEBTOON.webp",
+    "style": "webtoon",
+    "revised": false
+  },
+  {
+    "id": 23,
+    "file": "assets/converted/MINGTORI_023_WEBTOON.webp",
+    "style": "webtoon",
+    "revised": false
+  },
+  {
+    "id": 24,
+    "file": "assets/converted/MINGTORI_024_WEBTOON.webp",
+    "style": "webtoon",
+    "revised": false
+  },
+  {
+    "id": 25,
+    "file": "assets/converted/MINGTORI_025_WEBTOON.webp",
+    "style": "webtoon",
+    "revised": false
+  },
+  {
+    "id": 26,
+    "file": "assets/converted/MINGTORI_026_WEBTOON.webp",
+    "style": "webtoon",
+    "revised": false
+  },
+  {
+    "id": 27,
+    "file": "assets/converted/MINGTORI_027_WEBTOON.webp",
+    "style": "webtoon",
+    "revised": false
+  },
+  {
+    "id": 28,
+    "file": "assets/converted/MINGTORI_028_WEBTOON.webp",
+    "style": "webtoon",
+    "revised": false
+  },
+  {
+    "id": 29,
+    "file": "assets/converted/MINGTORI_029_WEBTOON.webp",
+    "style": "webtoon",
+    "revised": false
+  },
+  {
+    "id": 30,
+    "file": "assets/converted/MINGTORI_030_REAL.webp",
+    "style": "real",
+    "revised": false
+  },
+  {
+    "id": 33,
+    "file": "assets/converted/MINGTORI_033_WEBTOON.webp",
+    "style": "webtoon",
+    "revised": true
+  },
+  {
+    "id": 34,
+    "file": "assets/converted/MINGTORI_034_WEBTOON.webp",
+    "style": "webtoon",
+    "revised": true
+  },
+  {
+    "id": 35,
+    "file": "assets/converted/MINGTORI_035_REAL.webp",
+    "style": "real",
+    "revised": true
+  },
+  {
+    "id": 36,
+    "file": "assets/converted/MINGTORI_036_WEBTOON.webp",
+    "style": "webtoon",
+    "revised": true
+  },
+  {
+    "id": 37,
+    "file": "assets/converted/MINGTORI_037_WEBTOON.webp",
+    "style": "webtoon",
+    "revised": true
+  },
+  {
+    "id": 38,
+    "file": "assets/converted/MINGTORI_038_REAL.webp",
+    "style": "real",
+    "revised": true
+  },
+  {
+    "id": 39,
+    "file": "assets/converted/MINGTORI_039_WEBTOON.webp",
+    "style": "webtoon",
+    "revised": true
+  },
+  {
+    "id": 40,
+    "file": "assets/converted/MINGTORI_040_WEBTOON.webp",
+    "style": "webtoon",
+    "revised": true
+  },
+  {
+    "id": 41,
+    "file": "assets/converted/MINGTORI_041_WEBTOON.webp",
+    "style": "webtoon",
+    "revised": true
+  },
+  {
+    "id": 42,
+    "file": "assets/converted/MINGTORI_042_WEBTOON.webp",
+    "style": "webtoon",
+    "revised": true
+  },
+  {
+    "id": 43,
+    "file": "assets/converted/MINGTORI_043_WEBTOON.webp",
+    "style": "webtoon",
+    "revised": true
+  }
+]
