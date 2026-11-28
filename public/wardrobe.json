@@ -1,0 +1,290 @@
+[
+  {
+    "key": "wardrobe-cardigan-real",
+    "file": "assets/wardrobe/cardigan-real.webp",
+    "title": "그레이 니트 가디건",
+    "style": "real",
+    "kind": "clothing",
+    "collection": "SOFT GRAY · 아이템"
+  },
+  {
+    "key": "wardrobe-cardigan-webtoon",
+    "file": "assets/wardrobe/cardigan-webtoon.webp",
+    "title": "그레이 니트 가디건",
+    "style": "webtoon",
+    "kind": "clothing",
+    "collection": "SOFT GRAY · 아이템"
+  },
+  {
+    "key": "wardrobe-shorts-real",
+    "file": "assets/wardrobe/shorts-real.webp",
+    "title": "블랙 데님 쇼츠",
+    "style": "real",
+    "kind": "clothing",
+    "collection": "SOFT GRAY · 아이템"
+  },
+  {
+    "key": "wardrobe-shorts-webtoon",
+    "file": "assets/wardrobe/shorts-webtoon.webp",
+    "title": "블랙 데님 쇼츠",
+    "style": "webtoon",
+    "kind": "clothing",
+    "collection": "SOFT GRAY · 아이템"
+  },
+  {
+    "key": "wardrobe-necklace-real",
+    "file": "assets/wardrobe/necklace-real.webp",
+    "title": "M 펜던트 목걸이",
+    "style": "real",
+    "kind": "accessory",
+    "collection": "SOFT GRAY · 아이템"
+  },
+  {
+    "key": "wardrobe-necklace-webtoon",
+    "file": "assets/wardrobe/necklace-webtoon.webp",
+    "title": "M 펜던트 목걸이",
+    "style": "webtoon",
+    "kind": "accessory",
+    "collection": "SOFT GRAY · 아이템"
+  },
+  {
+    "key": "wardrobe-earrings-real",
+    "file": "assets/wardrobe/earrings-real.webp",
+    "title": "실버 스터드 귀걸이",
+    "style": "real",
+    "kind": "accessory",
+    "collection": "SOFT GRAY · 아이템"
+  },
+  {
+    "key": "wardrobe-earrings-webtoon",
+    "file": "assets/wardrobe/earrings-webtoon.webp",
+    "title": "실버 스터드 귀걸이",
+    "style": "webtoon",
+    "kind": "accessory",
+    "collection": "SOFT GRAY · 아이템"
+  },
+  {
+    "key": "wardrobe-belt-real",
+    "file": "assets/wardrobe/belt-real.webp",
+    "title": "블랙 벨트",
+    "style": "real",
+    "kind": "accessory",
+    "collection": "SOFT GRAY · 아이템"
+  },
+  {
+    "key": "wardrobe-belt-webtoon",
+    "file": "assets/wardrobe/belt-webtoon.webp",
+    "title": "블랙 벨트",
+    "style": "webtoon",
+    "kind": "accessory",
+    "collection": "SOFT GRAY · 아이템"
+  },
+  {
+    "key": "wardrobe-blue-top-real",
+    "file": "assets/wardrobe/blue-top-real.webp",
+    "title": "그레이 헨리넥 톱",
+    "style": "real",
+    "kind": "clothing",
+    "collection": "SOFT BLUE"
+  },
+  {
+    "key": "wardrobe-blue-top-webtoon",
+    "file": "assets/wardrobe/blue-top-webtoon.webp",
+    "title": "그레이 헨리넥 톱",
+    "style": "webtoon",
+    "kind": "clothing",
+    "collection": "SOFT BLUE"
+  },
+  {
+    "key": "wardrobe-blue-skirt-real",
+    "file": "assets/wardrobe/blue-skirt-real.webp",
+    "title": "그레이 미니 스커트",
+    "style": "real",
+    "kind": "clothing",
+    "collection": "SOFT BLUE"
+  },
+  {
+    "key": "wardrobe-blue-skirt-webtoon",
+    "file": "assets/wardrobe/blue-skirt-webtoon.webp",
+    "title": "그레이 미니 스커트",
+    "style": "webtoon",
+    "kind": "clothing",
+    "collection": "SOFT BLUE"
+  },
+  {
+    "key": "wardrobe-blue-necklace-real",
+    "file": "assets/wardrobe/blue-necklace-real.webp",
+    "title": "실버 미니 펜던트 목걸이",
+    "style": "real",
+    "kind": "accessory",
+    "collection": "SOFT BLUE"
+  },
+  {
+    "key": "wardrobe-blue-necklace-webtoon",
+    "file": "assets/wardrobe/blue-necklace-webtoon.webp",
+    "title": "실버 미니 펜던트 목걸이",
+    "style": "webtoon",
+    "kind": "accessory",
+    "collection": "SOFT BLUE"
+  },
+  {
+    "key": "wardrobe-blue-pumps-real",
+    "file": "assets/wardrobe/blue-pumps-real.webp",
+    "title": "화이트 포인티드 펌프스",
+    "style": "real",
+    "kind": "accessory",
+    "collection": "SOFT BLUE"
+  },
+  {
+    "key": "wardrobe-blue-pumps-webtoon",
+    "file": "assets/wardrobe/blue-pumps-webtoon.webp",
+    "title": "화이트 포인티드 펌프스",
+    "style": "webtoon",
+    "kind": "accessory",
+    "collection": "SOFT BLUE"
+  },
+  {
+    "key": "wardrobe-black-top-real",
+    "file": "assets/wardrobe/black-top-real.webp",
+    "title": "블랙 셔링 슬리브리스",
+    "style": "real",
+    "kind": "clothing",
+    "collection": "BLACK ROMANCE"
+  },
+  {
+    "key": "wardrobe-black-top-webtoon",
+    "file": "assets/wardrobe/black-top-webtoon.webp",
+    "title": "블랙 셔링 슬리브리스",
+    "style": "webtoon",
+    "kind": "clothing",
+    "collection": "BLACK ROMANCE"
+  },
+  {
+    "key": "wardrobe-black-skirt-real",
+    "file": "assets/wardrobe/black-skirt-real.webp",
+    "title": "블랙 레이스 티어드 스커트",
+    "style": "real",
+    "kind": "clothing",
+    "collection": "BLACK ROMANCE"
+  },
+  {
+    "key": "wardrobe-black-skirt-webtoon",
+    "file": "assets/wardrobe/black-skirt-webtoon.webp",
+    "title": "블랙 레이스 티어드 스커트",
+    "style": "webtoon",
+    "kind": "clothing",
+    "collection": "BLACK ROMANCE"
+  },
+  {
+    "key": "wardrobe-black-pumps-real",
+    "file": "assets/wardrobe/black-pumps-real.webp",
+    "title": "블랙 포인티드 펌프스",
+    "style": "real",
+    "kind": "accessory",
+    "collection": "BLACK ROMANCE"
+  },
+  {
+    "key": "wardrobe-black-pumps-webtoon",
+    "file": "assets/wardrobe/black-pumps-webtoon.webp",
+    "title": "블랙 포인티드 펌프스",
+    "style": "webtoon",
+    "kind": "accessory",
+    "collection": "BLACK ROMANCE"
+  },
+  {
+    "key": "wardrobe-ivory-dress-real",
+    "file": "assets/wardrobe/ivory-dress-real.webp",
+    "title": "아이보리 쉬폰 드레스",
+    "style": "real",
+    "kind": "clothing",
+    "collection": "IVORY BREEZE"
+  },
+  {
+    "key": "wardrobe-ivory-dress-webtoon",
+    "file": "assets/wardrobe/ivory-dress-webtoon.webp",
+    "title": "아이보리 쉬폰 드레스",
+    "style": "webtoon",
+    "kind": "clothing",
+    "collection": "IVORY BREEZE"
+  },
+  {
+    "key": "wardrobe-ivory-pumps-real",
+    "file": "assets/wardrobe/ivory-pumps-real.webp",
+    "title": "아이보리 펌프스",
+    "style": "real",
+    "kind": "accessory",
+    "collection": "IVORY BREEZE"
+  },
+  {
+    "key": "wardrobe-ivory-pumps-webtoon",
+    "file": "assets/wardrobe/ivory-pumps-webtoon.webp",
+    "title": "아이보리 펌프스",
+    "style": "webtoon",
+    "kind": "accessory",
+    "collection": "IVORY BREEZE"
+  },
+  {
+    "key": "wardrobe-charcoal-top-real",
+    "file": "assets/wardrobe/charcoal-top-real.webp",
+    "title": "차콜 브이넥 톱",
+    "style": "real",
+    "kind": "clothing",
+    "collection": "CHARCOAL DAYS"
+  },
+  {
+    "key": "wardrobe-charcoal-top-webtoon",
+    "file": "assets/wardrobe/charcoal-top-webtoon.webp",
+    "title": "차콜 브이넥 톱",
+    "style": "webtoon",
+    "kind": "clothing",
+    "collection": "CHARCOAL DAYS"
+  },
+  {
+    "key": "wardrobe-charcoal-jeans-real",
+    "file": "assets/wardrobe/charcoal-jeans-real.webp",
+    "title": "워시드 플레어 진",
+    "style": "real",
+    "kind": "clothing",
+    "collection": "CHARCOAL DAYS"
+  },
+  {
+    "key": "wardrobe-charcoal-jeans-webtoon",
+    "file": "assets/wardrobe/charcoal-jeans-webtoon.webp",
+    "title": "워시드 플레어 진",
+    "style": "webtoon",
+    "kind": "clothing",
+    "collection": "CHARCOAL DAYS"
+  },
+  {
+    "key": "wardrobe-charcoal-belt-real",
+    "file": "assets/wardrobe/charcoal-belt-real.webp",
+    "title": "브라운 버클 벨트",
+    "style": "real",
+    "kind": "accessory",
+    "collection": "CHARCOAL DAYS"
+  },
+  {
+    "key": "wardrobe-charcoal-belt-webtoon",
+    "file": "assets/wardrobe/charcoal-belt-webtoon.webp",
+    "title": "브라운 버클 벨트",
+    "style": "webtoon",
+    "kind": "accessory",
+    "collection": "CHARCOAL DAYS"
+  },
+  {
+    "key": "wardrobe-charcoal-boots-real",
+    "file": "assets/wardrobe/charcoal-boots-real.webp",
+    "title": "브라운 앵클 부츠",
+    "style": "real",
+    "kind": "accessory",
+    "collection": "CHARCOAL DAYS"
+  },
+  {
+    "key": "wardrobe-charcoal-boots-webtoon",
+    "file": "assets/wardrobe/charcoal-boots-webtoon.webp",
+    "title": "브라운 앵클 부츠",
+    "style": "webtoon",
+    "kind": "accessory",
+    "collection": "CHARCOAL DAYS"
+  }
+]
