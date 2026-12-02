@@ -453,5 +453,17 @@
     "legacy_file": "assets/archive/archive-043.png",
     "revised": true,
     "style": "real"
+  },
+  {
+    "id": 44,
+    "file": "assets/charcoal-muse/lookbook-webtoon.png",
+    "name": "mingtori_charcoal_muse_20261202",
+    "title": "CHARCOAL MUSE · 밍토리 룩북",
+    "collection": "CHARCOAL MUSE",
+    "date": "2026-12-02",
+    "width": 1024,
+    "height": 1536,
+    "style": "webtoon",
+    "revised": true
   }
 ]

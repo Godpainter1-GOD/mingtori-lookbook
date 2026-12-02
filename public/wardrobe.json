@@ -286,5 +286,117 @@
     "style": "webtoon",
     "kind": "accessory",
     "collection": "CHARCOAL DAYS"
+  },
+  {
+    "key": "wardrobe-cm-top-real",
+    "file": "assets/wardrobe/cm-top-real.webp",
+    "title": "블랙 튜브톱",
+    "style": "real",
+    "kind": "clothing",
+    "collection": "CHARCOAL MUSE · 아이템"
+  },
+  {
+    "key": "wardrobe-cm-top-webtoon",
+    "file": "assets/wardrobe/cm-top-webtoon.webp",
+    "title": "블랙 튜브톱",
+    "style": "webtoon",
+    "kind": "clothing",
+    "collection": "CHARCOAL MUSE · 아이템"
+  },
+  {
+    "key": "wardrobe-cm-skirt-real",
+    "file": "assets/wardrobe/cm-skirt-real.webp",
+    "title": "차콜 플리츠 스커트",
+    "style": "real",
+    "kind": "clothing",
+    "collection": "CHARCOAL MUSE · 아이템"
+  },
+  {
+    "key": "wardrobe-cm-skirt-webtoon",
+    "file": "assets/wardrobe/cm-skirt-webtoon.webp",
+    "title": "차콜 플리츠 스커트",
+    "style": "webtoon",
+    "kind": "clothing",
+    "collection": "CHARCOAL MUSE · 아이템"
+  },
+  {
+    "key": "wardrobe-cm-tights-real",
+    "file": "assets/wardrobe/cm-tights-real.webp",
+    "title": "시어 블랙 스타킹",
+    "style": "real",
+    "kind": "clothing",
+    "collection": "CHARCOAL MUSE · 아이템"
+  },
+  {
+    "key": "wardrobe-cm-tights-webtoon",
+    "file": "assets/wardrobe/cm-tights-webtoon.webp",
+    "title": "시어 블랙 스타킹",
+    "style": "webtoon",
+    "kind": "clothing",
+    "collection": "CHARCOAL MUSE · 아이템"
+  },
+  {
+    "key": "wardrobe-cm-necklace-real",
+    "file": "assets/wardrobe/cm-necklace-real.webp",
+    "title": "M 펜던트 목걸이",
+    "style": "real",
+    "kind": "accessory",
+    "collection": "CHARCOAL MUSE · 아이템"
+  },
+  {
+    "key": "wardrobe-cm-necklace-webtoon",
+    "file": "assets/wardrobe/cm-necklace-webtoon.webp",
+    "title": "M 펜던트 목걸이",
+    "style": "webtoon",
+    "kind": "accessory",
+    "collection": "CHARCOAL MUSE · 아이템"
+  },
+  {
+    "key": "wardrobe-cm-earrings-real",
+    "file": "assets/wardrobe/cm-earrings-real.webp",
+    "title": "실버 스터드 귀걸이",
+    "style": "real",
+    "kind": "accessory",
+    "collection": "CHARCOAL MUSE · 아이템"
+  },
+  {
+    "key": "wardrobe-cm-earrings-webtoon",
+    "file": "assets/wardrobe/cm-earrings-webtoon.webp",
+    "title": "실버 스터드 귀걸이",
+    "style": "webtoon",
+    "kind": "accessory",
+    "collection": "CHARCOAL MUSE · 아이템"
+  },
+  {
+    "key": "wardrobe-cm-hairtie-real",
+    "file": "assets/wardrobe/cm-hairtie-real.webp",
+    "title": "블랙 헤어끈",
+    "style": "real",
+    "kind": "accessory",
+    "collection": "CHARCOAL MUSE · 아이템"
+  },
+  {
+    "key": "wardrobe-cm-hairtie-webtoon",
+    "file": "assets/wardrobe/cm-hairtie-webtoon.webp",
+    "title": "블랙 헤어끈",
+    "style": "webtoon",
+    "kind": "accessory",
+    "collection": "CHARCOAL MUSE · 아이템"
+  },
+  {
+    "key": "wardrobe-cm-pumps-real",
+    "file": "assets/wardrobe/cm-pumps-real.webp",
+    "title": "블랙 포인티드 펌프스",
+    "style": "real",
+    "kind": "accessory",
+    "collection": "CHARCOAL MUSE · 아이템"
+  },
+  {
+    "key": "wardrobe-cm-pumps-webtoon",
+    "file": "assets/wardrobe/cm-pumps-webtoon.webp",
+    "title": "블랙 포인티드 펌프스",
+    "style": "webtoon",
+    "kind": "accessory",
+    "collection": "CHARCOAL MUSE · 아이템"
   }
 ]
