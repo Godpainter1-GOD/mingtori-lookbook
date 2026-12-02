@@ -232,5 +232,11 @@
     "file": "assets/converted/MINGTORI_043_WEBTOON.webp",
     "style": "webtoon",
     "revised": true
+  },
+  {
+    "id": 44,
+    "file": "assets/charcoal-muse/lookbook-real.png",
+    "style": "real",
+    "revised": true
   }
 ]
