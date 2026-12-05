@@ -13,7 +13,24 @@ function render(){
  grid.querySelectorAll('[data-item]').forEach(b=>b.addEventListener('click',()=>openItem(b.dataset.item)));
  document.getElementById('catalog-more').hidden=rows.length<=limit;document.getElementById('catalog-empty').hidden=Boolean(rows.length);
 }
-function openItem(key){const i=catalog.find(i=>i.key===key);if(!i)return;fullImage.src=i.file;fullImage.alt=titleOf(i);document.getElementById('viewer-title').textContent=titleOf(i)+' / '+styleLabel(i.style);viewer.showModal();window.dispatchEvent(new CustomEvent('lookbook-open',{detail:i}));document.body.style.overflow='hidden';viewer.querySelector('.viewer-scroll').scrollTop=0;}
+let outfitContext=null;
+const related=document.createElement('section');related.id='viewer-outfit-items';related.hidden=true;viewer.querySelector('.viewer-scroll').append(related);
+const outfitJump=document.createElement('button');outfitJump.className='outfit-jump';outfitJump.hidden=true;viewer.querySelector('.viewer-bar').after(outfitJump);
+outfitJump.addEventListener('click',()=>related.scrollIntoView({behavior:'smooth',block:'start'}));
+function renderOutfitItems(item){
+ if(item.collection==='WINTER COLLECTION'&&item.kind==='lookbook')outfitContext=item;
+ else if(!item.key.startsWith('winter-item-'))outfitContext=null;
+ const outfit=outfitContext;
+ related.hidden=!outfit;outfitJump.hidden=!outfit;if(!outfit)return;
+ const overview=outfit.look==='overview';
+ const products=catalog.filter(p=>p.key.startsWith('winter-item-')&&p.style===outfit.style&&(overview||p.looks?.includes(outfit.look)));
+ outfitJump.textContent=overview?'코디별 아이템 보기':'이 코디의 아이템 '+products.length+'개 보기';
+ const back=item.kind!=='lookbook'?`<button class="outfit-back" data-outfit-item="${esc(outfit.key)}">코디 ${overview?'전체 모음':esc(outfit.look)} 룩북으로 돌아가기</button>`:'';
+ const choices=overview?`<div class="outfit-choices">${catalog.filter(p=>p.collection==='WINTER COLLECTION'&&p.kind==='lookbook'&&p.style===outfit.style&&p.look!=='overview').map(p=>`<button data-outfit-item="${esc(p.key)}">코디 ${esc(p.look)}</button>`).join('')}</div>`:'';
+ related.innerHTML=`${back}<h2>${overview?'겨울 컬렉션':('코디 '+esc(outfit.look))}의 아이템</h2><p>같은 ${styleLabel(outfit.style)} 스타일의 의상·가방·신발·액세서리입니다. 품목을 누르면 크게 볼 수 있어요.</p>${choices}${['clothing','bag','shoes','accessory'].map(kind=>{const rows=products.filter(p=>p.kind===kind);return rows.length?`<h3>${kindLabel(kind)}</h3><div class="outfit-product-grid">${rows.map(p=>`<article><button data-outfit-item="${esc(p.key)}"><img src="${esc(p.file)}" alt="${esc(titleOf(p))} ${styleLabel(p.style)}" loading="lazy"><span>${esc(titleOf(p))}</span></button><a href="${esc(p.file)}" download>다운로드</a></article>`).join('')}</div>`:''}).join('')}`;
+ related.querySelectorAll('[data-outfit-item]').forEach(b=>b.addEventListener('click',()=>openItem(b.dataset.outfitItem)));
+}
+function openItem(key){const i=catalog.find(i=>i.key===key);if(!i)return;fullImage.src=i.file;fullImage.alt=titleOf(i);document.getElementById('viewer-title').textContent=titleOf(i)+' / '+styleLabel(i.style);renderOutfitItems(i);if(!viewer.open)viewer.showModal();window.dispatchEvent(new CustomEvent('lookbook-open',{detail:i}));document.body.style.overflow='hidden';viewer.querySelector('.viewer-scroll').scrollTop=0;}
 document.getElementById('close').addEventListener('click',()=>viewer.close());viewer.addEventListener('click',e=>{if(e.target===viewer)viewer.close()});viewer.addEventListener('close',()=>document.body.style.overflow='');
 document.querySelectorAll('[data-media]').forEach(b=>b.addEventListener('click',()=>{state.style=b.dataset.media;document.querySelectorAll('[data-media]').forEach(x=>{x.classList.toggle('active',x===b);x.setAttribute('aria-pressed',String(x===b))});limit=12;render()}));
 function setKind(kind){state.kind=kind;document.querySelectorAll('[data-category]').forEach(x=>{const active=x.dataset.category===kind;x.classList.toggle('active',active);x.setAttribute('aria-pressed',String(active))});limit=12;render();}
