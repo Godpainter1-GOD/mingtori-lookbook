@@ -560,5 +560,801 @@
     "style": "webtoon",
     "kind": "accessory",
     "collection": "CHARCOAL MUSE · 아이템"
+  },
+  {
+    "key": "winter-item-burgundy-cardigan-real",
+    "file": "assets/winter-items-20261205/winter-item-burgundy-cardigan-real.webp",
+    "title": "버건디 니트 카디건",
+    "style": "real",
+    "kind": "clothing",
+    "collection": "WINTER COLLECTION",
+    "looks": [
+      "01"
+    ]
+  },
+  {
+    "key": "winter-item-burgundy-cardigan-webtoon",
+    "file": "assets/winter-items-20261205/winter-item-burgundy-cardigan-webtoon.webp",
+    "title": "버건디 니트 카디건",
+    "style": "webtoon",
+    "kind": "clothing",
+    "collection": "WINTER COLLECTION",
+    "looks": [
+      "01"
+    ]
+  },
+  {
+    "key": "winter-item-black-jeans-real",
+    "file": "assets/winter-items-20261205/winter-item-black-jeans-real.webp",
+    "title": "블랙 와이드 데님",
+    "style": "real",
+    "kind": "clothing",
+    "collection": "WINTER COLLECTION",
+    "looks": [
+      "01"
+    ]
+  },
+  {
+    "key": "winter-item-black-jeans-webtoon",
+    "file": "assets/winter-items-20261205/winter-item-black-jeans-webtoon.webp",
+    "title": "블랙 와이드 데님",
+    "style": "webtoon",
+    "kind": "clothing",
+    "collection": "WINTER COLLECTION",
+    "looks": [
+      "01"
+    ]
+  },
+  {
+    "key": "winter-item-cream-knit-real",
+    "file": "assets/winter-items-20261205/winter-item-cream-knit-real.webp",
+    "title": "크림 니트",
+    "style": "real",
+    "kind": "clothing",
+    "collection": "WINTER COLLECTION",
+    "looks": [
+      "02"
+    ]
+  },
+  {
+    "key": "winter-item-cream-knit-webtoon",
+    "file": "assets/winter-items-20261205/winter-item-cream-knit-webtoon.webp",
+    "title": "크림 니트",
+    "style": "webtoon",
+    "kind": "clothing",
+    "collection": "WINTER COLLECTION",
+    "looks": [
+      "02"
+    ]
+  },
+  {
+    "key": "winter-item-brown-mini-real",
+    "file": "assets/winter-items-20261205/winter-item-brown-mini-real.webp",
+    "title": "브라운 플리츠 스커트",
+    "style": "real",
+    "kind": "clothing",
+    "collection": "WINTER COLLECTION",
+    "looks": [
+      "02"
+    ]
+  },
+  {
+    "key": "winter-item-brown-mini-webtoon",
+    "file": "assets/winter-items-20261205/winter-item-brown-mini-webtoon.webp",
+    "title": "브라운 플리츠 스커트",
+    "style": "webtoon",
+    "kind": "clothing",
+    "collection": "WINTER COLLECTION",
+    "looks": [
+      "02"
+    ]
+  },
+  {
+    "key": "winter-item-black-turtleneck-real",
+    "file": "assets/winter-items-20261205/winter-item-black-turtleneck-real.webp",
+    "title": "블랙 터틀넥",
+    "style": "real",
+    "kind": "clothing",
+    "collection": "WINTER COLLECTION",
+    "looks": [
+      "03"
+    ]
+  },
+  {
+    "key": "winter-item-black-turtleneck-webtoon",
+    "file": "assets/winter-items-20261205/winter-item-black-turtleneck-webtoon.webp",
+    "title": "블랙 터틀넥",
+    "style": "webtoon",
+    "kind": "clothing",
+    "collection": "WINTER COLLECTION",
+    "looks": [
+      "03"
+    ]
+  },
+  {
+    "key": "winter-item-black-crop-jacket-real",
+    "file": "assets/winter-items-20261205/winter-item-black-crop-jacket-real.webp",
+    "title": "블랙 크롭 재킷",
+    "style": "real",
+    "kind": "clothing",
+    "collection": "WINTER COLLECTION",
+    "looks": [
+      "03"
+    ]
+  },
+  {
+    "key": "winter-item-black-crop-jacket-webtoon",
+    "file": "assets/winter-items-20261205/winter-item-black-crop-jacket-webtoon.webp",
+    "title": "블랙 크롭 재킷",
+    "style": "webtoon",
+    "kind": "clothing",
+    "collection": "WINTER COLLECTION",
+    "looks": [
+      "03"
+    ]
+  },
+  {
+    "key": "winter-item-gray-jeans-real",
+    "file": "assets/winter-items-20261205/winter-item-gray-jeans-real.webp",
+    "title": "그레이 와이드 데님",
+    "style": "real",
+    "kind": "clothing",
+    "collection": "WINTER COLLECTION",
+    "looks": [
+      "03"
+    ]
+  },
+  {
+    "key": "winter-item-gray-jeans-webtoon",
+    "file": "assets/winter-items-20261205/winter-item-gray-jeans-webtoon.webp",
+    "title": "그레이 와이드 데님",
+    "style": "webtoon",
+    "kind": "clothing",
+    "collection": "WINTER COLLECTION",
+    "looks": [
+      "03"
+    ]
+  },
+  {
+    "key": "winter-item-gray-coat-real",
+    "file": "assets/winter-items-20261205/winter-item-gray-coat-real.webp",
+    "title": "그레이 롱 코트",
+    "style": "real",
+    "kind": "clothing",
+    "collection": "WINTER COLLECTION",
+    "looks": [
+      "04"
+    ]
+  },
+  {
+    "key": "winter-item-gray-coat-webtoon",
+    "file": "assets/winter-items-20261205/winter-item-gray-coat-webtoon.webp",
+    "title": "그레이 롱 코트",
+    "style": "webtoon",
+    "kind": "clothing",
+    "collection": "WINTER COLLECTION",
+    "looks": [
+      "04"
+    ]
+  },
+  {
+    "key": "winter-item-black-trousers-real",
+    "file": "assets/winter-items-20261205/winter-item-black-trousers-real.webp",
+    "title": "블랙 와이드 팬츠",
+    "style": "real",
+    "kind": "clothing",
+    "collection": "WINTER COLLECTION",
+    "looks": [
+      "04"
+    ]
+  },
+  {
+    "key": "winter-item-black-trousers-webtoon",
+    "file": "assets/winter-items-20261205/winter-item-black-trousers-webtoon.webp",
+    "title": "블랙 와이드 팬츠",
+    "style": "webtoon",
+    "kind": "clothing",
+    "collection": "WINTER COLLECTION",
+    "looks": [
+      "04"
+    ]
+  },
+  {
+    "key": "winter-item-brown-leather-real",
+    "file": "assets/winter-items-20261205/winter-item-brown-leather-real.webp",
+    "title": "브라운 가죽 재킷",
+    "style": "real",
+    "kind": "clothing",
+    "collection": "WINTER COLLECTION",
+    "looks": [
+      "05"
+    ]
+  },
+  {
+    "key": "winter-item-brown-leather-webtoon",
+    "file": "assets/winter-items-20261205/winter-item-brown-leather-webtoon.webp",
+    "title": "브라운 가죽 재킷",
+    "style": "webtoon",
+    "kind": "clothing",
+    "collection": "WINTER COLLECTION",
+    "looks": [
+      "05"
+    ]
+  },
+  {
+    "key": "winter-item-ivory-turtleneck-real",
+    "file": "assets/winter-items-20261205/winter-item-ivory-turtleneck-real.webp",
+    "title": "아이보리 터틀넥",
+    "style": "real",
+    "kind": "clothing",
+    "collection": "WINTER COLLECTION",
+    "looks": [
+      "05"
+    ]
+  },
+  {
+    "key": "winter-item-ivory-turtleneck-webtoon",
+    "file": "assets/winter-items-20261205/winter-item-ivory-turtleneck-webtoon.webp",
+    "title": "아이보리 터틀넥",
+    "style": "webtoon",
+    "kind": "clothing",
+    "collection": "WINTER COLLECTION",
+    "looks": [
+      "05"
+    ]
+  },
+  {
+    "key": "winter-item-light-jeans-real",
+    "file": "assets/winter-items-20261205/winter-item-light-jeans-real.webp",
+    "title": "라이트 블루 와이드 데님",
+    "style": "real",
+    "kind": "clothing",
+    "collection": "WINTER COLLECTION",
+    "looks": [
+      "05"
+    ]
+  },
+  {
+    "key": "winter-item-light-jeans-webtoon",
+    "file": "assets/winter-items-20261205/winter-item-light-jeans-webtoon.webp",
+    "title": "라이트 블루 와이드 데님",
+    "style": "webtoon",
+    "kind": "clothing",
+    "collection": "WINTER COLLECTION",
+    "looks": [
+      "05"
+    ]
+  },
+  {
+    "key": "winter-item-black-coat-real",
+    "file": "assets/winter-items-20261205/winter-item-black-coat-real.webp",
+    "title": "블랙 롱 코트",
+    "style": "real",
+    "kind": "clothing",
+    "collection": "WINTER COLLECTION",
+    "looks": [
+      "06"
+    ]
+  },
+  {
+    "key": "winter-item-black-coat-webtoon",
+    "file": "assets/winter-items-20261205/winter-item-black-coat-webtoon.webp",
+    "title": "블랙 롱 코트",
+    "style": "webtoon",
+    "kind": "clothing",
+    "collection": "WINTER COLLECTION",
+    "looks": [
+      "06"
+    ]
+  },
+  {
+    "key": "winter-item-charcoal-knit-real",
+    "file": "assets/winter-items-20261205/winter-item-charcoal-knit-real.webp",
+    "title": "차콜 니트",
+    "style": "real",
+    "kind": "clothing",
+    "collection": "WINTER COLLECTION",
+    "looks": [
+      "06"
+    ]
+  },
+  {
+    "key": "winter-item-charcoal-knit-webtoon",
+    "file": "assets/winter-items-20261205/winter-item-charcoal-knit-webtoon.webp",
+    "title": "차콜 니트",
+    "style": "webtoon",
+    "kind": "clothing",
+    "collection": "WINTER COLLECTION",
+    "looks": [
+      "06"
+    ]
+  },
+  {
+    "key": "winter-item-black-mini-real",
+    "file": "assets/winter-items-20261205/winter-item-black-mini-real.webp",
+    "title": "블랙 플리츠 스커트",
+    "style": "real",
+    "kind": "clothing",
+    "collection": "WINTER COLLECTION",
+    "looks": [
+      "06"
+    ]
+  },
+  {
+    "key": "winter-item-black-mini-webtoon",
+    "file": "assets/winter-items-20261205/winter-item-black-mini-webtoon.webp",
+    "title": "블랙 플리츠 스커트",
+    "style": "webtoon",
+    "kind": "clothing",
+    "collection": "WINTER COLLECTION",
+    "looks": [
+      "06"
+    ]
+  },
+  {
+    "key": "winter-item-ivory-puffer-real",
+    "file": "assets/winter-items-20261205/winter-item-ivory-puffer-real.webp",
+    "title": "아이보리 숏 패딩",
+    "style": "real",
+    "kind": "clothing",
+    "collection": "WINTER COLLECTION",
+    "looks": [
+      "07"
+    ]
+  },
+  {
+    "key": "winter-item-ivory-puffer-webtoon",
+    "file": "assets/winter-items-20261205/winter-item-ivory-puffer-webtoon.webp",
+    "title": "아이보리 숏 패딩",
+    "style": "webtoon",
+    "kind": "clothing",
+    "collection": "WINTER COLLECTION",
+    "looks": [
+      "07"
+    ]
+  },
+  {
+    "key": "winter-item-burgundy-turtleneck-real",
+    "file": "assets/winter-items-20261205/winter-item-burgundy-turtleneck-real.webp",
+    "title": "버건디 터틀넥",
+    "style": "real",
+    "kind": "clothing",
+    "collection": "WINTER COLLECTION",
+    "looks": [
+      "04",
+      "07"
+    ]
+  },
+  {
+    "key": "winter-item-burgundy-turtleneck-webtoon",
+    "file": "assets/winter-items-20261205/winter-item-burgundy-turtleneck-webtoon.webp",
+    "title": "버건디 터틀넥",
+    "style": "webtoon",
+    "kind": "clothing",
+    "collection": "WINTER COLLECTION",
+    "looks": [
+      "04",
+      "07"
+    ]
+  },
+  {
+    "key": "winter-item-ivory-trousers-real",
+    "file": "assets/winter-items-20261205/winter-item-ivory-trousers-real.webp",
+    "title": "아이보리 와이드 팬츠",
+    "style": "real",
+    "kind": "clothing",
+    "collection": "WINTER COLLECTION",
+    "looks": [
+      "07"
+    ]
+  },
+  {
+    "key": "winter-item-ivory-trousers-webtoon",
+    "file": "assets/winter-items-20261205/winter-item-ivory-trousers-webtoon.webp",
+    "title": "아이보리 와이드 팬츠",
+    "style": "webtoon",
+    "kind": "clothing",
+    "collection": "WINTER COLLECTION",
+    "looks": [
+      "07"
+    ]
+  },
+  {
+    "key": "winter-item-green-knit-real",
+    "file": "assets/winter-items-20261205/winter-item-green-knit-real.webp",
+    "title": "포레스트 그린 니트",
+    "style": "real",
+    "kind": "clothing",
+    "collection": "WINTER COLLECTION",
+    "looks": [
+      "08"
+    ]
+  },
+  {
+    "key": "winter-item-green-knit-webtoon",
+    "file": "assets/winter-items-20261205/winter-item-green-knit-webtoon.webp",
+    "title": "포레스트 그린 니트",
+    "style": "webtoon",
+    "kind": "clothing",
+    "collection": "WINTER COLLECTION",
+    "looks": [
+      "08"
+    ]
+  },
+  {
+    "key": "winter-item-black-maxi-real",
+    "file": "assets/winter-items-20261205/winter-item-black-maxi-real.webp",
+    "title": "블랙 롱 스커트",
+    "style": "real",
+    "kind": "clothing",
+    "collection": "WINTER COLLECTION",
+    "looks": [
+      "08"
+    ]
+  },
+  {
+    "key": "winter-item-black-maxi-webtoon",
+    "file": "assets/winter-items-20261205/winter-item-black-maxi-webtoon.webp",
+    "title": "블랙 롱 스커트",
+    "style": "webtoon",
+    "kind": "clothing",
+    "collection": "WINTER COLLECTION",
+    "looks": [
+      "08"
+    ]
+  },
+  {
+    "key": "winter-item-black-shoulder-real",
+    "file": "assets/winter-items-20261205/winter-item-black-shoulder-real.webp",
+    "title": "블랙 숄더백",
+    "style": "real",
+    "kind": "bag",
+    "collection": "WINTER COLLECTION",
+    "looks": [
+      "01",
+      "04",
+      "06",
+      "08"
+    ]
+  },
+  {
+    "key": "winter-item-black-shoulder-webtoon",
+    "file": "assets/winter-items-20261205/winter-item-black-shoulder-webtoon.webp",
+    "title": "블랙 숄더백",
+    "style": "webtoon",
+    "kind": "bag",
+    "collection": "WINTER COLLECTION",
+    "looks": [
+      "01",
+      "04",
+      "06",
+      "08"
+    ]
+  },
+  {
+    "key": "winter-item-brown-handbag-real",
+    "file": "assets/winter-items-20261205/winter-item-brown-handbag-real.webp",
+    "title": "브라운 핸드백",
+    "style": "real",
+    "kind": "bag",
+    "collection": "WINTER COLLECTION",
+    "looks": [
+      "02",
+      "05",
+      "07"
+    ]
+  },
+  {
+    "key": "winter-item-brown-handbag-webtoon",
+    "file": "assets/winter-items-20261205/winter-item-brown-handbag-webtoon.webp",
+    "title": "브라운 핸드백",
+    "style": "webtoon",
+    "kind": "bag",
+    "collection": "WINTER COLLECTION",
+    "looks": [
+      "02",
+      "05",
+      "07"
+    ]
+  },
+  {
+    "key": "winter-item-black-tote-real",
+    "file": "assets/winter-items-20261205/winter-item-black-tote-real.webp",
+    "title": "블랙 토트백",
+    "style": "real",
+    "kind": "bag",
+    "collection": "WINTER COLLECTION",
+    "looks": [
+      "03"
+    ]
+  },
+  {
+    "key": "winter-item-black-tote-webtoon",
+    "file": "assets/winter-items-20261205/winter-item-black-tote-webtoon.webp",
+    "title": "블랙 토트백",
+    "style": "webtoon",
+    "kind": "bag",
+    "collection": "WINTER COLLECTION",
+    "looks": [
+      "03"
+    ]
+  },
+  {
+    "key": "winter-item-black-chunky-real",
+    "file": "assets/winter-items-20261205/winter-item-black-chunky-real.webp",
+    "title": "블랙 청키 슈즈",
+    "style": "real",
+    "kind": "shoes",
+    "collection": "WINTER COLLECTION",
+    "looks": [
+      "01",
+      "04"
+    ]
+  },
+  {
+    "key": "winter-item-black-chunky-webtoon",
+    "file": "assets/winter-items-20261205/winter-item-black-chunky-webtoon.webp",
+    "title": "블랙 청키 슈즈",
+    "style": "webtoon",
+    "kind": "shoes",
+    "collection": "WINTER COLLECTION",
+    "looks": [
+      "01",
+      "04"
+    ]
+  },
+  {
+    "key": "winter-item-brown-boots-real",
+    "file": "assets/winter-items-20261205/winter-item-brown-boots-real.webp",
+    "title": "브라운 롱부츠",
+    "style": "real",
+    "kind": "shoes",
+    "collection": "WINTER COLLECTION",
+    "looks": [
+      "02"
+    ]
+  },
+  {
+    "key": "winter-item-brown-boots-webtoon",
+    "file": "assets/winter-items-20261205/winter-item-brown-boots-webtoon.webp",
+    "title": "브라운 롱부츠",
+    "style": "webtoon",
+    "kind": "shoes",
+    "collection": "WINTER COLLECTION",
+    "looks": [
+      "02"
+    ]
+  },
+  {
+    "key": "winter-item-gray-sneakers-real",
+    "file": "assets/winter-items-20261205/winter-item-gray-sneakers-real.webp",
+    "title": "그레이 스니커즈",
+    "style": "real",
+    "kind": "shoes",
+    "collection": "WINTER COLLECTION",
+    "looks": [
+      "03"
+    ]
+  },
+  {
+    "key": "winter-item-gray-sneakers-webtoon",
+    "file": "assets/winter-items-20261205/winter-item-gray-sneakers-webtoon.webp",
+    "title": "그레이 스니커즈",
+    "style": "webtoon",
+    "kind": "shoes",
+    "collection": "WINTER COLLECTION",
+    "looks": [
+      "03"
+    ]
+  },
+  {
+    "key": "winter-item-white-sneakers-real",
+    "file": "assets/winter-items-20261205/winter-item-white-sneakers-real.webp",
+    "title": "화이트 스니커즈",
+    "style": "real",
+    "kind": "shoes",
+    "collection": "WINTER COLLECTION",
+    "looks": [
+      "05",
+      "07"
+    ]
+  },
+  {
+    "key": "winter-item-white-sneakers-webtoon",
+    "file": "assets/winter-items-20261205/winter-item-white-sneakers-webtoon.webp",
+    "title": "화이트 스니커즈",
+    "style": "webtoon",
+    "kind": "shoes",
+    "collection": "WINTER COLLECTION",
+    "looks": [
+      "05",
+      "07"
+    ]
+  },
+  {
+    "key": "winter-item-black-tall-boots-real",
+    "file": "assets/winter-items-20261205/winter-item-black-tall-boots-real.webp",
+    "title": "블랙 롱부츠",
+    "style": "real",
+    "kind": "shoes",
+    "collection": "WINTER COLLECTION",
+    "looks": [
+      "06"
+    ]
+  },
+  {
+    "key": "winter-item-black-tall-boots-webtoon",
+    "file": "assets/winter-items-20261205/winter-item-black-tall-boots-webtoon.webp",
+    "title": "블랙 롱부츠",
+    "style": "webtoon",
+    "kind": "shoes",
+    "collection": "WINTER COLLECTION",
+    "looks": [
+      "06"
+    ]
+  },
+  {
+    "key": "winter-item-black-ankle-boots-real",
+    "file": "assets/winter-items-20261205/winter-item-black-ankle-boots-real.webp",
+    "title": "블랙 앵클부츠",
+    "style": "real",
+    "kind": "shoes",
+    "collection": "WINTER COLLECTION",
+    "looks": [
+      "08"
+    ]
+  },
+  {
+    "key": "winter-item-black-ankle-boots-webtoon",
+    "file": "assets/winter-items-20261205/winter-item-black-ankle-boots-webtoon.webp",
+    "title": "블랙 앵클부츠",
+    "style": "webtoon",
+    "kind": "shoes",
+    "collection": "WINTER COLLECTION",
+    "looks": [
+      "08"
+    ]
+  },
+  {
+    "key": "winter-item-black-belt-real",
+    "file": "assets/winter-items-20261205/winter-item-black-belt-real.webp",
+    "title": "블랙 실버 버클 벨트",
+    "style": "real",
+    "kind": "accessory",
+    "collection": "WINTER COLLECTION",
+    "looks": [
+      "01",
+      "04"
+    ]
+  },
+  {
+    "key": "winter-item-black-belt-webtoon",
+    "file": "assets/winter-items-20261205/winter-item-black-belt-webtoon.webp",
+    "title": "블랙 실버 버클 벨트",
+    "style": "webtoon",
+    "kind": "accessory",
+    "collection": "WINTER COLLECTION",
+    "looks": [
+      "01",
+      "04"
+    ]
+  },
+  {
+    "key": "winter-item-ivory-scarf-real",
+    "file": "assets/winter-items-20261205/winter-item-ivory-scarf-real.webp",
+    "title": "아이보리 프린지 머플러",
+    "style": "real",
+    "kind": "accessory",
+    "collection": "WINTER COLLECTION",
+    "looks": [
+      "02"
+    ]
+  },
+  {
+    "key": "winter-item-ivory-scarf-webtoon",
+    "file": "assets/winter-items-20261205/winter-item-ivory-scarf-webtoon.webp",
+    "title": "아이보리 프린지 머플러",
+    "style": "webtoon",
+    "kind": "accessory",
+    "collection": "WINTER COLLECTION",
+    "looks": [
+      "02"
+    ]
+  },
+  {
+    "key": "winter-item-sheer-tights-real",
+    "file": "assets/winter-items-20261205/winter-item-sheer-tights-real.webp",
+    "title": "시어 블랙 스타킹",
+    "style": "real",
+    "kind": "accessory",
+    "collection": "WINTER COLLECTION",
+    "looks": [
+      "02",
+      "06"
+    ]
+  },
+  {
+    "key": "winter-item-sheer-tights-webtoon",
+    "file": "assets/winter-items-20261205/winter-item-sheer-tights-webtoon.webp",
+    "title": "시어 블랙 스타킹",
+    "style": "webtoon",
+    "kind": "accessory",
+    "collection": "WINTER COLLECTION",
+    "looks": [
+      "02",
+      "06"
+    ]
+  },
+  {
+    "key": "winter-item-gold-hairclip-real",
+    "file": "assets/winter-items-20261205/winter-item-gold-hairclip-real.webp",
+    "title": "골드 헤어 클립",
+    "style": "real",
+    "kind": "accessory",
+    "collection": "WINTER COLLECTION",
+    "looks": [
+      "05"
+    ]
+  },
+  {
+    "key": "winter-item-gold-hairclip-webtoon",
+    "file": "assets/winter-items-20261205/winter-item-gold-hairclip-webtoon.webp",
+    "title": "골드 헤어 클립",
+    "style": "webtoon",
+    "kind": "accessory",
+    "collection": "WINTER COLLECTION",
+    "looks": [
+      "05"
+    ]
+  },
+  {
+    "key": "winter-item-ivory-ribbon-real",
+    "file": "assets/winter-items-20261205/winter-item-ivory-ribbon-real.webp",
+    "title": "아이보리 리본 핀",
+    "style": "real",
+    "kind": "accessory",
+    "collection": "WINTER COLLECTION",
+    "looks": [
+      "07"
+    ]
+  },
+  {
+    "key": "winter-item-ivory-ribbon-webtoon",
+    "file": "assets/winter-items-20261205/winter-item-ivory-ribbon-webtoon.webp",
+    "title": "아이보리 리본 핀",
+    "style": "webtoon",
+    "kind": "accessory",
+    "collection": "WINTER COLLECTION",
+    "looks": [
+      "07"
+    ]
+  },
+  {
+    "key": "winter-item-pendant-necklace-real",
+    "file": "assets/winter-items-20261205/winter-item-pendant-necklace-real.webp",
+    "title": "미니 펜던트 목걸이",
+    "style": "real",
+    "kind": "accessory",
+    "collection": "WINTER COLLECTION",
+    "looks": [
+      "01",
+      "02",
+      "04",
+      "05"
+    ]
+  },
+  {
+    "key": "winter-item-pendant-necklace-webtoon",
+    "file": "assets/winter-items-20261205/winter-item-pendant-necklace-webtoon.webp",
+    "title": "미니 펜던트 목걸이",
+    "style": "webtoon",
+    "kind": "accessory",
+    "collection": "WINTER COLLECTION",
+    "looks": [
+      "01",
+      "02",
+      "04",
+      "05"
+    ]
   }
 ]
