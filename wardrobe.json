@@ -1,5 +1,55 @@
 [
   {
+    "key": "stripes-black-lookbook-real",
+    "file": "assets/stripes-black-20261212/mingtori-hyperreal-4k.png",
+    "title": "STRIPES & BLACK · 스트라이프 룩북 · 4K",
+    "style": "real",
+    "kind": "lookbook",
+    "collection": "STRIPES & BLACK",
+    "is4k": true
+  },
+  {
+    "key": "stripes-black-clothing-real",
+    "file": "assets/stripes-black-20261212/mingtori-outfit-real.png",
+    "title": "STRIPES & BLACK · 스트라이프 의상셋",
+    "style": "real",
+    "kind": "clothing",
+    "collection": "STRIPES & BLACK"
+  },
+  {
+    "key": "stripes-black-accessory-real",
+    "file": "assets/stripes-black-20261212/mingtori-accessories-real.png",
+    "title": "STRIPES & BLACK · 플라워 액세서리셋",
+    "style": "real",
+    "kind": "accessory",
+    "collection": "STRIPES & BLACK"
+  },
+  {
+    "key": "stripes-black-lookbook-webtoon",
+    "file": "assets/stripes-black-20261212/mingtori-webtoon-4k.png",
+    "title": "STRIPES & BLACK · 스트라이프 룩북 · 4K",
+    "style": "webtoon",
+    "kind": "lookbook",
+    "collection": "STRIPES & BLACK",
+    "is4k": true
+  },
+  {
+    "key": "stripes-black-clothing-webtoon",
+    "file": "assets/stripes-black-20261212/mingtori-outfit-webtoon.png",
+    "title": "STRIPES & BLACK · 스트라이프 의상셋",
+    "style": "webtoon",
+    "kind": "clothing",
+    "collection": "STRIPES & BLACK"
+  },
+  {
+    "key": "stripes-black-accessory-webtoon",
+    "file": "assets/stripes-black-20261212/mingtori-accessories-webtoon.png",
+    "title": "STRIPES & BLACK · 플라워 액세서리셋",
+    "style": "webtoon",
+    "kind": "accessory",
+    "collection": "STRIPES & BLACK"
+  },
+  {
     "key": "winter-look-01-real",
     "file": "assets/winter-20261205/winter-look-01-real.webp",
     "title": "WINTER COLLECTION · 코디 01 · 버건디 카디건",
