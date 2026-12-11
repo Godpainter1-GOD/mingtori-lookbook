@@ -18,6 +18,14 @@ const related=document.createElement('section');related.id='viewer-outfit-items'
 const outfitJump=document.createElement('button');outfitJump.className='outfit-jump';outfitJump.hidden=true;viewer.querySelector('.viewer-bar').after(outfitJump);
 outfitJump.addEventListener('click',()=>related.scrollIntoView({behavior:'smooth',block:'start'}));
 function renderOutfitItems(item){
+ if(item.collection==='STRIPES & BLACK'){
+  outfitContext=null;
+  const products=catalog.filter(p=>p.collection===item.collection&&p.style===item.style&&p.key!==item.key);
+  related.hidden=false;outfitJump.hidden=false;outfitJump.textContent='같은 코디의 룩북·의상·액세서리 보기';
+  related.innerHTML='<h2>STRIPES &amp; BLACK · 함께 보기</h2><div class="outfit-product-grid">'+products.map(p=>`<article><button data-stripes-item="${esc(p.key)}"><img src="${esc(p.file)}" alt="${esc(titleOf(p))}" loading="lazy"><span>${esc(titleOf(p))}</span></button><a href="${esc(p.file)}" download>다운로드</a></article>`).join('')+'</div>';
+  related.querySelectorAll('[data-stripes-item]').forEach(b=>b.addEventListener('click',()=>openItem(b.dataset.stripesItem)));return;
+ }
+
  if(item.collection==='WINTER COLLECTION'&&item.kind==='lookbook')outfitContext=item;
  else if(!item.key.startsWith('winter-item-'))outfitContext=null;
  const outfit=outfitContext;
@@ -43,6 +51,6 @@ Promise.all(['archive.json','conversions.json','wardrobe.json'].map(file=>fetch(
  originals=originals.filter(allowed).sort((a,b)=>Number(Boolean(b.revised))-Number(Boolean(a.revised))||b.id-a.id);
  const main=['real','webtoon'].map(style=>({key:'main-'+style,title:'SOFT BLUE · 최신 룩북',file:'assets/MINGTORI_LOOKBOOK_'+(style==='real'?'REAL':'WEBTOON')+'_4K.png',style,kind:'lookbook',collection:'SOFT BLUE',is4k:true}));
  catalog=[...main,...originals.flatMap(i=>{const c=conversions.find(c=>c.id===i.id);const style=i.style||(c?.style==='real'?'webtoon':'real');return[{...i,key:'o'+i.id,style,kind:'lookbook'},...(c?[{...i,...c,key:'c'+i.id,kind:'lookbook'}]:[])]}),...wardrobe];
- catalog.sort((a,b)=>Number(b.collection==='WINTER COLLECTION')-Number(a.collection==='WINTER COLLECTION')||Number(b.collection.startsWith('CHARCOAL MUSE')&&b.kind==='lookbook')-Number(a.collection.startsWith('CHARCOAL MUSE')&&a.kind==='lookbook'));const named=['CHARCOAL MUSE','SOFT BLUE','SOFT GRAY','BLACK ROMANCE','IVORY BREEZE','CHARCOAL DAYS'];catalog=catalog.map(i=>({...i,collection:named.find(n=>titleOf(i).startsWith(n)||i.collection.startsWith(n))||i.collection})); const select=document.getElementById('catalog-collection');[...new Set(catalog.map(i=>i.collection))].forEach(c=>select.add(new Option(c,c)));window.mingtoriCatalog=catalog;window.dispatchEvent(new Event('catalog-ready'));render();
+ catalog.sort((a,b)=>Number(b.collection==='STRIPES & BLACK')-Number(a.collection==='STRIPES & BLACK')||Number(b.collection==='WINTER COLLECTION')-Number(a.collection==='WINTER COLLECTION')||Number(b.collection.startsWith('CHARCOAL MUSE')&&b.kind==='lookbook')-Number(a.collection.startsWith('CHARCOAL MUSE')&&a.kind==='lookbook'));const named=['CHARCOAL MUSE','SOFT BLUE','SOFT GRAY','BLACK ROMANCE','IVORY BREEZE','CHARCOAL DAYS'];catalog=catalog.map(i=>({...i,collection:named.find(n=>titleOf(i).startsWith(n)||i.collection.startsWith(n))||i.collection})); const requestedCollection=new URLSearchParams(location.search).get('collection');if(catalog.some(i=>i.collection===requestedCollection))state.collection=requestedCollection; const select=document.getElementById('catalog-collection');[...new Set(catalog.map(i=>i.collection))].forEach(c=>select.add(new Option(c,c)));select.value=state.collection;window.mingtoriCatalog=catalog;window.dispatchEvent(new Event('catalog-ready'));render();
 }).catch(()=>{document.getElementById('catalog-count').textContent='이미지를 불러오지 못했습니다. 페이지를 새로고침해주세요.'});
 
